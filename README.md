@@ -1,162 +1,167 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/dev?id=7086930298279250852" target="_blank">
-    <img alt="" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
+    <img alt="KBY-AI: face recognition, liveness detection, and ID verification SDKs" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
   </a>  
 </p>
 
-### Our facial recognition algorithm is globally top-ranked by NIST in the FRVT 1:1 leaderboards. <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>  
-[Latest NIST FRVT evaluation report 2024-12-20](https://pages.nist.gov/frvt/html/frvt11.html)  
+# Face Recognition SDK for Windows (Python)
 
-![FRVT Sheet](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+This repository demonstrates face recognition in Python using the KBY-AI Server SDK for Windows. It extracts face features and compares two faces, using either image files or base64-encoded images.
 
-#### 🆔 ID Document Liveness Detection - Linux - [Here](https://web.kby-ai.com)  <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
-#### 🤗 Hugging Face - [Here](https://huggingface.co/kby-ai)
-#### 📚 Product & Resources - [Here](https://github.com/kby-ai/Product)
-#### 🛟 Help Center - [Here](https://docs.kby-ai.com)
-#### 💼 KYC Verification Demo - [Here](https://github.com/kby-ai/KYC-Verification-Demo-Android)
-#### 🙋‍♀️ Docker Hub - [Here](https://hub.docker.com/r/kbyai/face-recognition)
+## Resources
 
-# FaceRecognition-Windows
-## Overview
-This repository demonstrates an advanced face recognition technology by implementing face comparison based on face feature extraction and face matching algorithm.<br/>
-It includes features that allow for testing face recognition between two images using both image files and base64-encoded images.
+- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
+- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com)
+- **Docker Hub:** [kbyai/face-recognition](https://hub.docker.com/r/kbyai/face-recognition)
+- **Hugging Face:** [KBY-AI on Hugging Face](https://huggingface.co/kby-ai)
+- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
+- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
 
-> In this repo, we integrated `KBY-AI`'s face recognition solution into `Windows Server SDK`.<br/>
-> We can customize the SDK to align with your specific requirements.
+## NIST FRTE Evaluation
 
-### ◾FaceSDK(Server) Details
-  | Face Liveness Detection      | 🔽 Face Recognition |
+KBY-AI's face recognition algorithm is ranked among the top performers in the NIST Face Recognition Technology Evaluation (FRTE) 1:1, formerly known as FRVT. See the [NIST FRTE 1:1 report](https://pages.nist.gov/frvt/html/frvt11.html).
+
+![KBY-AI results in the NIST FRTE 1:1 evaluation, 2024-12-20](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+
+### Face SDK (Server) Features
+
+  | Face Liveness Detection      | Face Recognition (this repository) |
   |------------------|------------------|
   | Face Detection        | <b>Face Detection</b>    |
-  | Face Liveness Detection        | <b>Face Recognition(Face Matching or Face Comparison)</b>    |
-  | Pose Estimation        | <b>Pose Estimation    |
-  | 68 points Face Landmark Detection        | <b>68 points Face Landmark Detection</b>    |
-  | Face Quality Calculation        | <b>Face Occlusion Detection</b>        |
+  | Face Liveness Detection        | <b>Face Recognition (Face Matching)</b>    |
+  | Pose Estimation        | <b>Pose Estimation</b>    |
+  | 68-Point Face Landmark Detection        | <b>68-Point Face Landmark Detection</b>    |
+  | Face Quality Calculation        | <b>Face Quality Calculation</b>        |
   | Face Occlusion Detection        | <b>Face Occlusion Detection</b>        |
   | Eye Closure Detection        | <b>Eye Closure Detection</b>       |
   | Mouth Opening Check        | <b>Mouth Opening Check</b>        |
 
-### ◾FaceSDK(Server) Product List
+### Face SDK (Server) Repositories
+
   | No.      | Repository | SDK Details |
   |------------------|------------------|------------------|
-  | 1        | [Face Liveness Detection - Linux](https://github.com/kby-ai/FaceLivenessDetection-Docker)    | Face Livness Detection |
-  | 2        | [Face Liveness Detection - Windows](https://github.com/kby-ai/FaceLivenessDetection-Windows)    | Face Livness Detection |
-  | 3        | [Face Liveness Detection - C#](https://github.com/kby-ai/FaceLivenessDetection-CSharp-.Net)    | Face Livness Detection |
+  | 1        | [Face Liveness Detection - Linux](https://github.com/kby-ai/FaceLivenessDetection-Docker)    | Face Liveness Detection |
+  | 2        | [Face Liveness Detection - Windows](https://github.com/kby-ai/FaceLivenessDetection-Windows)    | Face Liveness Detection |
+  | 3        | [Face Liveness Detection - C#](https://github.com/kby-ai/FaceLivenessDetection-CSharp-.Net)    | Face Liveness Detection |
   | 4        | [Face Recognition - Linux](https://github.com/kby-ai/FaceRecognition-Docker)    | Face Recognition |
   | ➡️        | <b>[Face Recognition - Windows](https://github.com/kby-ai/FaceRecognition-Windows)</b>    | <b>Face Recognition</b> |
   | 6        | [Face Recognition - C#](https://github.com/kby-ai/FaceRecognition-CSharp-.NET)    | Face Recognition |
 
-> To get `Face SDK(mobile)`, please visit products [here](https://github.com/kby-ai/Product):<br/>
+> Looking for the mobile version? See the [KBY-AI product catalog](https://github.com/kby-ai/Product).
 
 ## Try the API
+
 ### Online Demo
-  You can test the SDK using images from the following URL:
-  `https://web.kby-ai.com`
-  
-  ![image](https://github.com/kby-ai/FaceRecognition-Docker/assets/125717930/a7aa607c-8c40-4ef0-9592-7332c97457ca)
-  
+
+Test the SDK with your own images in the [KBY-AI online demo](https://web.kby-ai.com).
+
+  ![Windows face recognition example](https://github.com/kby-ai/FaceRecognition-Docker/assets/125717930/a7aa607c-8c40-4ef0-9592-7332c97457ca)
+
 ### Postman
-  To test the API, you can use `Postman`. Here are the endpoints for testing:
-  - Test with an image file: Send a POST request to `http://18.221.33.238:8081/compare_face`.
-  - Test with a base64-encoded image: Send a POST request to `http://18.221.33.238:8081/compare_face_base64`.
 
-    You can download the `Postman` collection to easily access and use these endpoints. [click here](https://github.com/kby-ai/FaceRecognition-Docker/tree/main/postman/kby-ai-face.postman_collection.json)
-    
-    ![image](https://github.com/kby-ai/FaceRecognition-Docker/assets/125717930/dce48454-6d41-46f0-9623-b26bec103616)
+  You can test the API with Postman using these endpoints:
+  - Image file: send a `POST` request to `http://18.221.33.238:8081/compare_face`.
+  - Base64-encoded image: send a `POST` request to `http://18.221.33.238:8081/compare_face_base64`.
 
+    Download the [Postman collection](https://github.com/kby-ai/FaceRecognition-Docker/tree/main/postman/kby-ai-face.postman_collection.json) to get started quickly.
+
+    ![Windows face recognition example](https://github.com/kby-ai/FaceRecognition-Docker/assets/125717930/dce48454-6d41-46f0-9623-b26bec103616)
 
 ## SDK License
 
-This project uses `KBY-AI`'s `Face Recognition Server SDK`, which requires a license per machine.
+This SDK requires a license for each machine it runs on.
 
-- The code below shows how to use the license: https://github.com/kby-ai/FaceRecognition-Windows/blob/6090da85e684cc699bd4a8c45e9b986ef2a91aac/test.py#L19-L34
+This code shows how to activate the SDK with your license key:
 
-- To request the license, please provide us with the `machine code` obtained from the `getMachineCode` function.
+https://github.com/kby-ai/FaceRecognition-Windows/blob/6090da85e684cc699bd4a8c45e9b986ef2a91aac/test.py#L19-L34
 
-#### Please contact us:
-🧙`Email:` contact@kby-ai.com</br>
-🧙`Telegram:` [@kbyaisupport](https://t.me/kbyaisupport)</br>
-🧙`WhatsApp:` [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
-🧙`Discord:` [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
+To request a license, send us the machine code returned by the `getMachineCode` function:
 
-## How to run
+- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
+- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
+- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
+- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
 
-> We have not published `facesdk2.dll`. If you need the `SDK dynamic file(*.dll)`, please get in touch with us.
+## How to Run
 
+> `facesdk2.dll` is not included in this repository. Contact us to request the SDK library (`.dll`).
 
 ### 1. System Requirements
+
   - CPU: 2 cores or more (Recommended: 2 cores)
   - RAM: 4 GB or more (Recommended: 8 GB)
   - HDD: 4 GB or more (Recommended: 8 GB)
   - OS: Windows 7 or later
-  - Dependency: OpenVINO™ Runtime (Version: 2022.3), ncnn Runtime(20220721) or later, Vulkan SDK Runtime(1.3.250)
+  - Dependencies: OpenVINO™ Runtime 2022.3, ncnn runtime (20220721) or later, Vulkan SDK runtime (1.3.250)
 
 ### 2. Setup and Test
-  - Clone the project:
+
+  - Clone the repository:
     ```bash
     git clone https://github.com/kby-ai/FaceRecognition-Windows.git
     ```
-  - Download the model from Google Drive and unzip: [click here](https://drive.google.com/file/d/19vA7ZOlo19BcW8v4iCoCGahUEbgKCo48/view?usp=sharing)
+  - Download the [model files from Google Drive](https://drive.google.com/file/d/19vA7ZOlo19BcW8v4iCoCGahUEbgKCo48/view?usp=sharing) and unzip them.
 
-  - Run the python code:
+  - Run the Python script:
     ```bash
     python test.py
     ```
-  - Send us the machine code and then we will give you a license key.
-  
-    After that, update the license.txt file by overwriting the license key that you received. Then, run python code again.
-    
-    ![image](https://github.com/kby-ai/FaceLivenessDetection-Windows/assets/125717930/345cb742-cef3-43b4-b46a-c84c94087826)
-    
-    ![image](https://github.com/kby-ai/FaceLivenessDetection-Windows/assets/125717930/0069fcd9-c35b-4020-ade9-7dced03918d2)
+  - Send us the machine code to receive your license key.
+
+    Then replace the contents of `license.txt` with the license key you received, and run the Python script again.
+
+    ![Windows face recognition example](https://github.com/kby-ai/FaceLivenessDetection-Windows/assets/125717930/345cb742-cef3-43b4-b46a-c84c94087826)
+
+    ![Windows face recognition example](https://github.com/kby-ai/FaceLivenessDetection-Windows/assets/125717930/0069fcd9-c35b-4020-ade9-7dced03918d2)
 
 ## About SDK
 
 ### 1. Initializing the SDK
 
-- Step One
+**Step 1**
 
-  First, obtain the `machine code` for activation and request a license based on the `machine code`.
+  Get the machine code and use it to request a license.
   ```python
   machineCode = getMachineCode()
   print("machineCode: ", machineCode.decode('utf-8'))
   ```
-  
-- Step Two
 
-  Next, activate the SDK using the received license.
+**Step 2**
+
+  Activate the SDK with the license you received.
   ```python
   setActivation(license.encode('utf-8'))
   ```  
-  If activation is successful, the return value will be `SDK_SUCCESS`. Otherwise, an error value will be returned.
+  Returns `SDK_SUCCESS` if activation succeeds, or an error code otherwise.
 
-- Step Three
+**Step 3**
 
-  After activation, call the initialization function of the SDK.
+  After activation, initialize the SDK.
   ```python
   initSDK("data".encode('utf-8'))
   ```
-  The first parameter is the path to the model.
+  The parameter is the path to the model.
 
-  If initialization is successful, the return value will be `SDK_SUCCESS`. Otherwise, an error value will be returned.
+  Returns `SDK_SUCCESS` if initialization succeeds, or an error code otherwise.
 
-### 2. Enum and Structure
+### 2. Enumerations and Structures
+
   - SDK_ERROR
-  
-    This enumeration represents the return value of the `initSDK` and `setActivation` functions.
+
+    Return values of the `initSDK` and `setActivation` functions.
 
     | Feature| Value | Name |
     |------------------|------------------|------------------|
     | Successful activation or initialization        | 0    | SDK_SUCCESS |
     | License key error        | -1    | SDK_LICENSE_KEY_ERROR |
-    | AppID error (Not used in Server SDK)       | -2    | SDK_LICENSE_APPID_ERROR |
+    | App ID error (not used in the server SDK)       | -2    | SDK_LICENSE_APPID_ERROR |
     | License expiration        | -3    | SDK_LICENSE_EXPIRED |
     | Not activated      | -4    | SDK_NO_ACTIVATED |
     | Failed to initialize SDK       | -5    | SDK_INIT_ERROR |
 
 - FaceBox
-  
-    This structure represents the output of the face detection function.
+
+    The output of the face detection function.
 
     | Feature| Type | Name |
     |------------------|------------------|------------------|
@@ -168,63 +173,67 @@ This project uses `KBY-AI`'s `Face Recognition Server SDK`, which requires a lic
     | Eye closure (0 ~ 1)       | float    | left_eye_closed, right_eye_closed |
     | Face occlusion (0 ~ 1)       | float    | face_occlusion |
     | Mouth opening (0 ~ 1)       | float    | mouth_opened |
-    | 68 points facial landmark        | float [68 * 2]    | landmarks_68 |
+    | 68-point facial landmarks        | float [68 * 2]    | landmarks_68 |
     | Face templates        | unsigned char [2048]    | templates |
-  
-    > 68 points facial landmark
-    
-    <img src="https://user-images.githubusercontent.com/125717930/235560305-ee1b6a39-5dab-4832-a214-732c379cabfd.png" width=500/>
+
+    > 68-point facial landmarks
+
+    <img alt="68-point facial landmark diagram" src="https://user-images.githubusercontent.com/125717930/235560305-ee1b6a39-5dab-4832-a214-732c379cabfd.png" width=500/>
 
 ### 3. APIs
+
   - Face Detection
-  
-    The `Face SDK` provides a single API for detecting faces, determining `face orientation` (yaw, roll, pitch), assessing `face quality`, detecting `facial occlusion`, `eye closure`, `mouth opening`, and identifying `facial landmarks`.
-    
-    The function can be used as follows:
+
+    A single function detects faces and returns face orientation (yaw, roll, pitch), face quality, facial occlusion, eye closure, mouth opening, and facial landmarks.
+
+    Example:
 
     ```python
     faceBoxes = (FaceBox * maxFaceCount)()
     faceCount = faceDetection(image_np, image_np.shape[1], image_np.shape[0], faceBoxes, maxFaceCount)
     ```
-    
-    This function requires 5 parameters.
-    * The first parameter: the byte array of the RGB image buffer.
-    * The second parameter: the width of the image.
-    * The third parameter: the height of the image.
-    * The fourth parameter: the `FaceBox` array allocated with `maxFaceCount` for storing the detected faces.
-    * The fifth parameter: the count allocated for the maximum `FaceBox` objects.
 
-    The function returns the count of the detected face.
+    Parameters:
+
+    * Byte array of the RGB image buffer.
+    * Width of the image.
+    * Height of the image.
+    * The `FaceBox` array allocated with `maxFaceCount` for storing the detected faces.
+    * Maximum number of `FaceBox` objects.
+
+    It returns the number of detected faces.
 
   - Create Template
 
-    The SDK provides a function that enables the generation of `template`s from RGB data. These `template`s can be used for face verification between two faces.
+    This function creates a face template from RGB data. Use templates to compare two faces.
 
-    The function can be used as follows:
+    Example:
 
     ```python    
     templateExtraction(image_np1, image_np1.shape[1], image_np1.shape[0], faceBoxes1[0])
     ```
 
-    This function requires 4 parameters.
-    * The first parameter: the byte array of the RGB image buffer.
-    * The second parameter: the width of the image.
-    * The third parameter: the height of the image.
-    * The fourth parameter: the `FaceBox` object obtained from the `faceDetection` function.
+    Parameters:
 
-    If the `template` extraction is successful, the function will return `0`. Otherwise, it will return `-1`.
-    
-  - Calculation similiarity
+    * Byte array of the RGB image buffer.
+    * Width of the image.
+    * Height of the image.
+    * The `FaceBox` object obtained from the `faceDetection` function.
 
-    The `similarityCalculation` function takes a byte array of two `template`s as a parameter. 
+    It returns `0` on success and `-1` on failure.
+
+  - Calculate Similarity
+
+    The `similarityCalculation` function compares two face templates.
 
     ```python
     similarity = similarityCalculation(faceBoxes1[0].templates, faceBoxes2[0].templates)
     ```
 
-    It returns the similarity value between the two `template`s, which can be used to determine the level of likeness between the two individuals.
+    It returns a similarity score that indicates how likely it is that both templates belong to the same person.
 
 ### 4. Thresholds
-  The default thresholds are as the following below:
-  https://github.com/kby-ai/FaceRecognition-Windows/blob/6090da85e684cc699bd4a8c45e9b986ef2a91aac/test.py#L14-L16
 
+  Default thresholds:
+
+  https://github.com/kby-ai/FaceRecognition-Windows/blob/6090da85e684cc699bd4a8c45e9b986ef2a91aac/test.py#L14-L16
